@@ -1,0 +1,8 @@
+# Binari e Oggetti
+stellar_dashboard
+*.o
+*.out
+
+# Configurazioni locali
+.vscode/
+.DS_Store
